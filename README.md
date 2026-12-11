@@ -2,6 +2,12 @@
 # ШИНОМОНТАЖ "BALANSIR"
 # TIRE SERVICE “BALANSIR”
 
+[Место нахождения / lokation -> "Google Maps"](https://maps.app.goo.gl/YxJrtGV4fQbmCYth7)
+
+[Место нахождения / lokation -> "Yandex Maps"](https://yandex.ru/maps/org/127635895745?si=89tkqkcddn490qrvd5cvha9q08) 
+
+[Связаться / Call ->  "INSTAGRAM"](https://www.instagram.com/balansir__?jplx=MWNidzIxbG5pcG03cg==) 
+
 # Время работы:
 # Пн, Вт, Ср, Чт, Пт: 18:00-21:00
 # Сб, Вс: 08:00-20:00
@@ -9,12 +15,6 @@
 # Working hours:
 # Mon, Tue, Wed, Thu, Fri: 18:00-21:00
 # Sat, Sun: 08:00-20:00
-
-[Место нахождения / lokation -> "Google Maps"](https://maps.app.goo.gl/YxJrtGV4fQbmCYth7)
-
-[Место нахождения / lokation -> "Yandex Maps"](https://yandex.ru/maps/org/127635895745?si=89tkqkcddn490qrvd5cvha9q08) 
-
-[Связаться / Call ->  "INSTAGRAM"](https://www.instagram.com/balansir__?jplx=MWNidzIxbG5pcG03cg==) 
 
 Адрес: Республика Беларусь, Гомельская область,Мозырский район, агрогородок Криничный,улица Полесская 1 "В"
 
