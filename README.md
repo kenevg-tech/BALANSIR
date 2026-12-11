@@ -10,3 +10,7 @@
 
 
 [Место нахождения шиномонтажа "BALANSIR" на "Google картах", с возможностью проложить маршрут.](https://maps.app.goo.gl/YxJrtGV4fQbmCYth7) 
+
+[Связь через VIBER](https://viber.me/375257407070) 
+
+
