@@ -10,16 +10,14 @@
 # Mon, Tue, Wed, Thu, Fri: 18:00-21:00
 # Sat, Sun: 08:00-20:00
 
-Адрес: Республика Беларусь, Гомельская область,Мозырский район, агрогородок Криничный,улица Полесская 1 "В"
-
-Address: Republic of Belarus, Gomel Region, Mozyr District, agricultural town of Krinichny, Polesskaya Street 1 “V”
-
+[Место нахождения / lokation -> "Google Maps"](https://maps.app.goo.gl/YxJrtGV4fQbmCYth7)
 
 [Место нахождения / lokation -> "Yandex Maps"](https://yandex.ru/maps/org/127635895745?si=89tkqkcddn490qrvd5cvha9q08) 
 
-
-[Место нахождения / lokation -> "Google Maps"](https://maps.app.goo.gl/YxJrtGV4fQbmCYth7) 
-
 [Связаться / Call ->  "INSTAGRAM"](https://www.instagram.com/balansir__?jplx=MWNidzIxbG5pcG03cg==) 
+
+Адрес: Республика Беларусь, Гомельская область,Мозырский район, агрогородок Криничный,улица Полесская 1 "В"
+
+Address: Republic of Belarus, Gomel Region, Mozyr District, agricultural town of Krinichny, Polesskaya Street 1 “V”
 
 
