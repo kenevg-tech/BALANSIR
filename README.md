@@ -15,11 +15,11 @@
 Address: Republic of Belarus, Gomel Region, Mozyr District, agricultural town of Krinichny, Polesskaya Street 1 “V”
 
 
-["Yandex Maps"](https://yandex.ru/maps/org/127635895745?si=89tkqkcddn490qrvd5cvha9q08) 
+[Место нахождения / lokation-> "Yandex Maps"](https://yandex.ru/maps/org/127635895745?si=89tkqkcddn490qrvd5cvha9q08) 
 
 
-["Google Maps"](https://maps.app.goo.gl/YxJrtGV4fQbmCYth7) 
+[Место нахождения / lokation-> "Google Maps"](https://maps.app.goo.gl/YxJrtGV4fQbmCYth7) 
 
-[Связаться через INSTAGRAM](https://www.instagram.com/balansir__?jplx=MWNidzIxbG5pcG03cg==) 
+[Связаться / Call ->  INSTAGRAM](https://www.instagram.com/balansir__?jplx=MWNidzIxbG5pcG03cg==) 
 
 
