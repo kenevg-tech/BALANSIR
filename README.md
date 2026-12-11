@@ -6,7 +6,7 @@
 
 [Место нахождения / lokation -> "Yandex Maps"](https://yandex.ru/maps/org/127635895745?si=89tkqkcddn490qrvd5cvha9q08) 
 
-[Связаться / Call ->  "INSTAGRAM"](https://www.instagram.com/balansir__?jplx=MWNidzIxbG5pcG03cg==) 
+[Связаться / Call ->  "Instagram"](https://www.instagram.com/balansir__?jplx=MWNidzIxbG5pcG03cg==) 
 
 # Время работы:
 # Пн, Вт, Ср, Чт, Пт: 18:00-21:00
